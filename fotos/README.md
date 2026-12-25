@@ -1,0 +1,1 @@
+Las fotos r1 a r19 forman los rollos en plaza.js. La r20 está reservada para el final.
